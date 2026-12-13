@@ -1,52 +1,49 @@
-# my_readme
-\<!-- ✨ Animated GitHub Profile README -->
-
-\<div align="center">
-
 # 💜 Hi, I'm Tulasi Bobbara!
 
-### 👩‍💻 Aspiring Software Developer | AI & ML Enthusiast
+### Aspiring Software Developer | AI & ML Enthusiast
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=DA70D6&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Engineering;Python+%7C+Java+%7C+JavaScript;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=22\&duration=3000\&pause=1000\&color=DA70D6\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+%26+Engineering;Python+%7C+Java+%7C+JavaScript;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality)!" alt="Typing SVG" />
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=DA70D6&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Engineering;Python+%7C+Java+%7C+JavaScript;AI+%26+Machine+Learning;Building+Ideas+Into+Reality!)](https://git.io/typing-svg)
 
-\<img src="[https://komarev.com/ghpvc/?username=tulasibobbara&label=PROFILE+VIEWS&color=DA70D6&style=for-the-badge](https://komarev.com/ghpvc/?username=tulasibobbara\&label=PROFILE+VIEWS\&color=DA70D6\&style=for-the-badge)" alt="Profile Views"/>
-
-\</div>
+![Profile Views](https://komarev.com/ghpvc/?username=tulasibobbara&color=DA70D6&style=flat-square)
 
 ---
 
 ## 🌸 About Me
 
 - 🎓 Final-Year B.Tech Student in CSE (AI & ML).
-- 💻 Passionate about Software Development and Artificial Intelligence.
-- 🚀 Building real-world projects using Python, Java, and Web Technologies.
-- 🌱 Currently exploring AI-powered applications and Full-Stack Development.
-- 🤝 Interested in internships, collaborations, and new opportunities.
-- ✨ Believe in learning, building, and growing every day!
+- 💻 Interested in Software Development and Artificial Intelligence.
+- 🚀 Building real-world applications using Python, Java and Web Technologies.
+- 🌱 Currently exploring Full-Stack Development and AI-powered applications.
+- 🤝 Open to internships and collaboration opportunities.
+- ✨ Learning something new every day!
 
 ---
 
-## 💻 Tech Stack
+## 🛠️ Technical Skills
 
-\<div align="center">
+**Programming Languages**
 
-### Programming Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-\<img src="[https://skillicons.dev/icons?i=java,python,js](https://skillicons.dev/icons?i=java,python,js)" />
+**Web Technologies**
 
-### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=html,css](https://skillicons.dev/icons?i=html,css)" />
+**Backend & Databases**
 
-### Backend & Databases
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-\<img src="[https://skillicons.dev/icons?i=fastapi,flask,mysql,mongodb,sqlite](https://skillicons.dev/icons?i=fastapi,flask,mysql,mongodb,sqlite)" />
+**Tools**
 
-### Tools & Platforms
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-
-\</div>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
@@ -54,17 +51,17 @@
 
 ### 💰 AI Expense Analyzer
 
-An AI-powered expense tracking application that helps users manage expenses, analyze spending habits, and receive intelligent budgeting insights.
+An AI-powered expense management application that tracks daily expenses, analyzes spending habits and generates intelligent budgeting insights.
 
-**Tech:** HTML, CSS, JavaScript, Python, FastAPI, SQLite, Gemini AI.
+**Technologies:** Python, FastAPI, HTML, CSS, JavaScript, SQLite, Gemini AI.
 
 🔗 [Live Demo](https://ai-expense-analyzer-frontend.onrender.com/login.html)
 
 ### 🌬️ Wind Energy Prediction
 
-A Machine Learning application that predicts wind energy potential using weather information and Random Forest Regression.
+A Machine Learning application that predicts wind energy potential using weather data and Random Forest Regression.
 
-**Tech:** Python, Flask, Machine Learning, Random Forest, OpenWeather API.
+**Technologies:** Python, Flask, Machine Learning, Random Forest, OpenWeather API.
 
 🔗 [GitHub Repository](https://github.com/tulasibobbara/Wind_Energy_Prediction)
 
@@ -72,9 +69,9 @@ A Machine Learning application that predicts wind energy potential using weather
 
 ### 🌐 Personal Portfolio
 
-A personal portfolio website showcasing my technical skills, projects, and professional journey.
+A responsive portfolio website showcasing my technical skills, projects and professional journey.
 
-**Tech:** HTML, CSS, JavaScript.
+**Technologies:** HTML, CSS, JavaScript.
 
 🔗 [Visit Portfolio](https://tulasibobbara.github.io/tulasi-portfolio)
 
@@ -85,53 +82,31 @@ A personal portfolio website showcasing my technical skills, projects, and profe
 - Google AI-ML Virtual Internship
 - Java Full Stack Development – EduSkills
 - Generative AI with IBM Cloud – SmartBridge
-- Artificial Intelligence & Machine Learning Internship – SmartBridge
+- AI & ML Internship – SmartBridge
 - Python Essentials – Cisco
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tulasibobbara&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=tulasibobbara&show_icons=true&theme=tokyonight&hide_border=true&title_color=DA70D6&icon_color=DA70D6](https://github-readme-stats.vercel.app/api?username=tulasibobbara\&show_icons=true\&theme=tokyonight\&hide_border=true\&title_color=DA70D6\&icon_color=DA70D6)" />
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=tulasibobbara&layout=compact&theme=tokyonight&hide_border=true)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=tulasibobbara&layout=compact&theme=tokyonight&hide_border=true&title_color=DA70D6](https://github-readme-stats.vercel.app/api/top-langs/?username=tulasibobbara\&layout=compact\&theme=tokyonight\&hide_border=true\&title_color=DA70D6)" />
-
-\<img width="70%" src="[https://streak-stats.demolab.com?user=tulasibobbara&theme=tokyonight&hide_border=true&ring=DA70D6&fire=DA70D6&currStreakLabel=DA70D6](https://streak-stats.demolab.com?user=tulasibobbara\&theme=tokyonight\&hide_border=true\&ring=DA70D6\&fire=DA70D6\&currStreakLabel=DA70D6)" />
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=tulasibobbara&theme=tokyonight&hide_border=true)
 
 ---
 
-## 🐍 Contribution Graph
+## 🌐 Connect With Me
 
-\<div align="center">
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tulasibobbara)
 
-\<img src="[https://raw.githubusercontent.com/tulasibobbara/tulasibobbara/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/tulasibobbara/tulasibobbara/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" />
+[![Portfolio](https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge&logo=googlechrome&logoColor=white)](https://tulasibobbara.github.io/tulasi-portfolio)
 
-\</div>
-
----
-
-## 🌐 Let's Connect!
-
-\<div align="center">
-
-\<a href="[https://github.com/tulasibobbara](https://github.com/tulasibobbara)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://tulasibobbara.github.io/tulasi-portfolio](https://tulasibobbara.github.io/tulasi-portfolio)"> \<img src="[https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-DA70D6?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
-
-\</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
 
 ---
 
-\<div align="center">
+### 💜 Dream. Learn. Build. Repeat.
 
-### 💜 "Dream. Learn. Build. Repeat."
-
-⭐ Thanks for visiting my GitHub profile!
-
-\</div>
+*Thanks for visiting my GitHub profile!*
